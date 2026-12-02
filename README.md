@@ -40,8 +40,8 @@ Pour avoir le vôtre, trois façons, de la plus simple à la plus libre. Dans le
 
 1. Sur [Render](https://render.com) : **New +**, **Web Service**, **Public Git Repository**, puis collez `https://github.com/yanks-user/Atlas-Server-Render`.
 2. Réglez *Language* sur **Docker**, choisissez le plan **Free**, et laissez le reste vide.
-3. Ajoutez la variable d'environnement `SERVER_PASSWORD` (8 caractères minimum), puis lancez le déploiement.
-4. Donnez aux joueurs l'adresse `wss://nom-du-service.onrender.com` et le mot de passe.
+3. Ajoutez la variable d'environnement `SERVER_PASSWORD` (8 caractères minimum, sans espace), puis lancez le déploiement.
+4. Donnez aux joueurs l'adresse `wss://nom-du-service.onrender.com` et le mot de passe (Votre https:// devient wss:// pour l'adresse de votre serveur).
 
 > **Plan gratuit** : le serveur s'endort après 15 minutes (le réveil prend environ une minute) et ses pseudos et sessions sont effacés à chaque redémarrage. L'option gratuite **Upstash** les garde : [voir comment](docs/upstash.md). Le service gratuit **UptimeRobot** peut aussi l'empêcher de s'endormir, en l'appelant toutes les 10 minutes : [voir comment](docs/uptimerobot.md). [Le pas-à-pas détaillé](docs/render.md) : vérifier, mettre à jour, changer le mot de passe.
 
