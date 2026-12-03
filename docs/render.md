@@ -38,6 +38,7 @@
 
 - L'onglet **Logs** affiche « Nouvelle version d'Atlas » quand il en existe une. Les joueurs, eux, sont prévenus dans l'application.
 - Cliquez sur **Manual Deploy**, puis **Deploy latest commit**.
+- Ou, depuis Atlas : bouton **Mettre à jour le serveur** du [panneau d'administration](administration.md), avec la variable `RENDER_DEPLOY_HOOK_URL`.
 - Le redéploiement coupe les joueurs connectés : choisissez un moment entre deux parties.
 
 ## Changer le mot de passe
