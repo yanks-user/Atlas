@@ -16,3 +16,4 @@ Sur le plan gratuit de Render, le disque est effacé à chaque redémarrage : le
 - Prévoyez une base par serveur, ou un `UPSTASH_KEY_PREFIX` différent pour chacun.
 - Seuls les pseudos réservés, les codes de session et les sessions gardées sont conservés. Après un redémarrage, les joueurs connectés se reconnectent.
 - Upstash est un service tiers : il reçoit les pseudos, les noms de session et des empreintes de jetons, jamais le mot de passe du serveur ni la voix.
+- Le [panneau d'administration](administration.md) d'Atlas montre si Upstash répond, liste ses clés et purge ce qui ne sert plus.

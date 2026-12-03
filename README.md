@@ -16,6 +16,7 @@ Une application Windows pour les parties de jeu en équipe, les soirées, les r�
 - **Overlays en jeu** : maintenez une touche, tournez la molette, relâchez : vous changez de canal sans quitter le jeu. Un second overlay choisit la RAD à qui parler, et une touche répond à la dernière personne entendue.
 - **Canaux masqués** : chacun ne voit que son canal, pour garder un secret (exemple plus bas).
 - **À votre façon** : image de profil, rôles, bips et effet radio personnels, fenêtre épinglable et réductible.
+- **Panneau d'administration** : la personne qui héberge le serveur le surveille et le gère depuis Atlas (état du serveur et d'Upstash, joueurs connectés, annonces, logs en direct), sans ouvrir Render ni Upstash : [voir comment](docs/administration.md).
 
 ## Télécharger
 Disponible sur Microsoft Store. [Atlas](https://apps.microsoft.com/detail/9NLBT472GGWZ?hl=fr-fr&gl=FR&ocid=pdpshare)
@@ -44,6 +45,8 @@ Pour avoir le vôtre, trois façons, de la plus simple à la plus libre. Dans le
 4. Donnez aux joueurs l'adresse `wss://nom-du-service.onrender.com` et le mot de passe (Votre https:// devient wss:// pour l'adresse de votre serveur).
 
 > **Plan gratuit** : le serveur s'endort après 15 minutes (le réveil prend environ une minute) et ses pseudos et sessions sont effacés à chaque redémarrage. L'option gratuite **Upstash** les garde : [voir comment](docs/upstash.md). Le service gratuit **UptimeRobot** peut aussi l'empêcher de s'endormir, en l'appelant toutes les 10 minutes : [voir comment](docs/uptimerobot.md). [Le pas-à-pas détaillé](docs/render.md) : vérifier, mettre à jour, changer le mot de passe.
+
+> **Administrer le serveur depuis Atlas** : avec la variable facultative `ADMIN_SECRET_KEY`, un panneau dans l'application suit l'état du serveur et d'Upstash, les joueurs connectés et les logs en direct : [voir comment](docs/administration.md).
 
 ## Docker
 
@@ -88,6 +91,8 @@ services:
       # Derrière un reverse proxy (HTTPS) : retirez les deux #
       # TLS: "off"
       # TRUST_PROXY: "true"
+      # Panneau d'administration dans Atlas (facultatif, 16 caractères minimum) : retirez le #
+      # ADMIN_SECRET_KEY: "une-autre-cle-bien-longue"
     volumes:
       # Pseudos, codes, sessions et certificat : survivent aux mises à jour
       - atlas-data:/data

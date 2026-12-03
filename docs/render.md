@@ -44,6 +44,10 @@
 
 Onglet **Environment** du service : modifiez `SERVER_PASSWORD`, puis enregistrez. Render relance le serveur, et les joueurs saisissent le nouveau mot de passe.
 
+## Administrer le serveur depuis Atlas
+
+Facultatif : ajoutez dans l'onglet **Environment** la variable `ADMIN_SECRET_KEY` (16 caractères minimum). Atlas ouvre alors un panneau d'administration qui remplace la plupart des visites sur Render : état du serveur, joueurs connectés, logs en direct, redémarrage. [Voir comment](administration.md).
+
 ## Le plan gratuit
 
 - Son disque est **effacé à chaque redémarrage** : les pseudos réservés, les codes et les sessions gardées disparaissent. [Upstash](upstash.md) les garde gratuitement.
