@@ -16,7 +16,7 @@ Une application Windows pour les parties de jeu en équipe, les soirées, les r�
 - **Overlays en jeu** : maintenez une touche, tournez la molette, relâchez : vous changez de canal sans quitter le jeu. Un second overlay choisit la RAD à qui parler, et une touche répond à la dernière personne entendue.
 - **Canaux masqués** : chacun ne voit que son canal, pour garder un secret (exemple plus bas).
 - **À votre façon** : image de profil, rôles, bips et effet radio personnels, fenêtre épinglable et réductible.
-- **Panneau d'administration** : la personne qui héberge le serveur le surveille et le gère depuis Atlas (état du serveur et d'Upstash, joueurs connectés, annonces, logs en direct), sans ouvrir Render ni Upstash : [voir comment](docs/administration.md).
+- **Panneau d'administration** : la personne qui héberge le serveur le surveille et le gère depuis Atlas (état du serveur et d'Upstash, joueurs connectés, pseudos réservés, annonces, logs en direct), sans ouvrir Render ni Upstash : [voir comment](docs/administration.md).
 
 ## Télécharger
 Disponible sur Microsoft Store. [Atlas](https://apps.microsoft.com/detail/9NLBT472GGWZ?hl=fr-fr&gl=FR&ocid=pdpshare)
